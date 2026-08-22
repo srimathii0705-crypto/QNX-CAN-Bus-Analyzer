@@ -1,0 +1,7 @@
+can_analyzer
+can_analyzer.exe
+can_log.csv
+*.o
+*.swp
+.vscode/
+.idea/
